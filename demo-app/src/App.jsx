@@ -14,7 +14,7 @@ function App() {
       <div className="grid-overlay" aria-hidden="true" />
 
       <main className="card">
-        <span className="eyebrow">DEPLOYMENT PULSE AVEC EDEN</span>
+        <span className="eyebrow">DEPLOYMENT PULSE</span>
 
         <h1>
           Ça tourne sur <span className="accent">Vercel</span>.
